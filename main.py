@@ -4,7 +4,7 @@ from store import Storage
 
 
 def main():
-    print("Welcome to TaskFlow")
+    print("Welcome back to TaskFlow")
     storage = Storage()
     manager = TaskManager()
     manager.tasks = storage.load()
