@@ -16,8 +16,11 @@ def main():
          if choice == "1":
               print("enter title name")
               title = input()
-              manager.add(title)
-              print(f"Added :{title}")
+              if title.strip()=="":
+                print("please enter a name ")
+              else:  
+                manager.add(title)
+                print(f"Added :{title}")
 
 
          elif choice =="2":
