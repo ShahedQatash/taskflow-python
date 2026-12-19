@@ -4,3 +4,9 @@ __pycache__/
 .env
 .vscode/
 .DS_Store
+slide*.py
+exercise_book.py
+wallet.py
+problems.py
+library.py
+library.json
